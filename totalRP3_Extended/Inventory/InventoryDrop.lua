@@ -362,9 +362,12 @@ local function initStashContainer()
 		checkDiscard(slotFrom);
 	end
 
-	stashContainer.Bottom:SetTexture("Interface\\ContainerFrame\\UI-Bag-Components-Keyring");
-	stashContainer.Middle:SetTexture("Interface\\ContainerFrame\\UI-Bag-Components-Keyring");
-	stashContainer.Top:SetTexture("Interface\\ContainerFrame\\UI-Bag-Components-Keyring");
+	-- Keyring textures don't exist on Forever, we'll keep the default ones there
+	if WOW_PROJECT_ID ~= WOW_PROJECT_CAMELOT then
+		stashContainer.Bottom:SetTexture("Interface\\ContainerFrame\\UI-Bag-Components-Keyring");
+		stashContainer.Middle:SetTexture("Interface\\ContainerFrame\\UI-Bag-Components-Keyring");
+		stashContainer.Top:SetTexture("Interface\\ContainerFrame\\UI-Bag-Components-Keyring");
+	end
 
 	TRP3_API.inventory.initContainerSlots(stashContainer, 2, 4, true);
 

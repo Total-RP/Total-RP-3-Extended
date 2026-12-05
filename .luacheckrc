@@ -353,5 +353,7 @@ stds.wow = {
 		"UNKNOWNOBJECT",
 		"USE",
 		"WHITE_FONT_COLOR",
+		"WOW_PROJECT_CAMELOT",
+		"WOW_PROJECT_ID"
 	},
 };
